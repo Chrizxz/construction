@@ -23,7 +23,7 @@
         padding-bottom: 4rem;
         font-size: 12px;
         margin: 0 auto;
-        width: 100%;
+        width: 90%;
         flex-direction: column;
     }
 

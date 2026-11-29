@@ -1,6 +1,5 @@
 <script>
 	import { fade } from 'svelte/transition';
-	import BackToTopButton from '$lib/components/BackToTop.svelte';
 	import NavigationBar from '$lib/components/NavigationBar.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 	import { onMount } from 'svelte';
@@ -44,7 +43,7 @@
 	:global(.page) {
 		margin: 0 auto;
 		min-height: 100vh;
-    	width: 100%;
+    	width: 90%;
 	}
 	
 	@media (max-width: 640px) {
