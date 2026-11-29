@@ -120,8 +120,8 @@ nav {
     }
 
     @keyframes mobSlideDownShadow {
-        55% {box-shadow: 0 0 0rem 40rem rgba(0,0,0,0);}
-        100% {box-shadow: 0 0 0rem 40rem rgba(0,0,0,0.5);}
+        55% {box-shadow: 0 0 0rem 60rem rgba(0,0,0,0);}
+        100% {box-shadow: 0 0 0rem 60rem rgba(0,0,0,0.5);}
     }
     
     @keyframes mobSlideUp {
@@ -130,8 +130,8 @@ nav {
     }
 
     @keyframes mobSlideUpShadow {
-        0% {box-shadow: 0 0 0rem 40rem rgba(0,0,0,0.5);}
-        23.5% {box-shadow: 0 0 0rem 40rem rgba(0,0,0,0);}
+        0% {box-shadow: 0 0 0rem 60rem rgba(0,0,0,0.5);}
+        23.5% {box-shadow: 0 0 0rem 60rem rgba(0,0,0,0);}
     }
 
     .mobLogo {
