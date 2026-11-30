@@ -121,8 +121,8 @@
                 <a href="/projects/barns" title="Barns" class="normLink" aria-label="Barns">Barns</a>
                 <a href="/projects/commercial" title="Commercial" class="normLink" aria-label="Commercial">Commercial</a>
             </div>
-            <a href="/contact" title="Contact Us" class="normLink" aria-label="Contact">Contact Us</a>
             <a href="/about" title="About Us" class="normLink" aria-label="About Us">About Us</a>
+            <a href="/contact" title="Contact" class="normLink" aria-label="Contact">Contact</a>
         </div>
     </div>
     <!--desktop view-->
@@ -141,8 +141,8 @@
                         <a href="/projects/commercial" title="Commercial" aria-label="Commercial">Commercial</a>
                     </div>
                 </li>
-                <li><a href="/contact" title="Contact Us" aria-label="Contact Us">Contact Us</a></li>
                 <li><a href="/about" title="About Us" aria-label="About Us">About Us</a></li>
+                <li><a href="/contact" title="Contact" aria-label="Contact">Contact</a></li>
             </div>
         </ul>
     </div>

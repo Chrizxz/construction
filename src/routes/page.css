@@ -335,7 +335,6 @@
 .sec4 .sec4_call a {
     padding: 0;
     background: none;
-    font-family: 'Instrument Sans', serif;
     font-size: 2rem;
     font-weight: 700;
     white-space: nowrap;
@@ -344,7 +343,7 @@
 
 .sec4 .sec4_call a:hover {
     background: none;
-    color: var(--main2);
+    color: var(--main);
 }
 
 

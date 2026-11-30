@@ -114,6 +114,7 @@
 /*  */
 
 .sec4 {
+    margin-top: 6rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -123,6 +124,7 @@
 
 .sec4_bg {
     background-image: url('/linesBg2.svg');
+    background-color: var(--bg3);
     position: absolute;
     width: 100vw;
     height: 100%;
@@ -167,17 +169,45 @@
     width: 80%;
 }
 
-.sec4 a {
-    color: var(--txtB);
-    background-color: var(--main2);
-    padding: 1rem 3rem;
-    color: var(--txtW);
-    transition: background-color 0.2s ease-in-out;
+.sec4_form {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3rem;
+    width: 100%;
 }
 
-.sec4 a:hover {
-    color: var(--txtW);
-    background-color: var(--main3);
+.sec4_formWrap {
+    flex: 1;
+    max-width: 40rem;
+}
+
+.sec4_call {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-left: 3rem;
+    border-left: 1px solid var(--navOutline);
+}
+
+.sec4_call span {
+    color: var(--txtB3);
+    opacity: 0.6;
+    padding-left: 0.1rem;
+}
+
+.sec4 .sec4_call a {
+    padding: 0;
+    background: none;
+    font-size: 2rem;
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--txtB);
+}
+
+.sec4 .sec4_call a:hover {
+    background: none;
+    color: var(--main);
 }
 
 /* Mobile */
@@ -233,5 +263,28 @@
 
     .sec4 p1 {
         width: 100%;
+    }
+
+    .sec4_call span {
+        color: var(--txtB);
+    }
+
+    .sec4_form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2rem;
+    }
+
+    .sec4_formWrap {
+        max-width: none;
+        width: 100%;
+    }
+
+    .sec4_call {
+        padding-left: 0;
+        padding-top: 2rem;
+        border-left: none;
+        border-top: 1px solid var(--navOutline);
+        align-items: center;
     }
 }
