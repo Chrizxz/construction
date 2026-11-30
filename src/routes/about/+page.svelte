@@ -60,7 +60,7 @@
             </p1>
         </div>
     </div>
-
+    <div class="sec4_sep"></div>
     <section id="connect" class="sec4">
         <div class="sec4_bg"></div>
         <div class="sec4_wrap">

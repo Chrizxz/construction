@@ -113,8 +113,10 @@
 
 /*  */
 
+.sec4_sep {
+    height: 6rem;
+}
 .sec4 {
-    margin-top: 6rem;
     display: flex;
     flex-direction: column;
     justify-content: center;

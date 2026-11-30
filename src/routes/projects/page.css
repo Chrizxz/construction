@@ -24,8 +24,63 @@
 
 .projWrap p1 {
     text-align: left;
-    padding-right: 3rem;
+    width: 80%;
     color: var(--txtB2);
+}
+
+.projGridMain {
+    display: flex !important;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 4rem;
+    width: 80%;
+}
+
+.projGridMain h2 {
+    text-align: left;
+    margin-top: .6rem;
+    font-size: 3rem;
+    color: var(--main);
+}
+
+.projMain .projImg {
+    position: relative;
+    width: 100%;
+    height: 20rem;
+    overflow: hidden;
+    border-left: 2rem solid var(--main);
+}
+
+.projMain .projImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 40%;
+    transition: transform 0.3s ease;
+}
+
+.projMain .projImg::before {
+    content: 'Click to view';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: var(--txtW);
+    text-transform: uppercase;
+    font-weight: 900;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 20rem;
+    background-color: var(--main);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 2;
+}
+
+.projMain .projImg:hover::before {
+    opacity: 0.6;
 }
 
 .projGrid {
@@ -40,7 +95,7 @@
     width: 20rem;
     height: 20rem;
     overflow: hidden;
-    border-left: 2rem solid var(--main);
+    border-left: 2rem solid var(--main2);
 }
 
 .projImg img {
@@ -51,7 +106,8 @@
 }
 
 .projImg::before {
-    content: 'Click to view';
+    content: 'Click to open';
+    background-color: var(--main2);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -64,7 +120,6 @@
     left: 0;
     width: 20rem;
     height: 20rem;
-    background-color: var(--main);
     opacity: 0;
     transition: opacity 0.3s ease;
     z-index: 2;
@@ -74,45 +129,50 @@
     opacity: 0.6;
 }
 
-.projGrid h2 {
-    text-align: left;
-    margin-top: .6rem;
-    font-size: 2.2rem;
-    color: var(--main);
-}
-
 .projGrid p1 {
     text-align: left;
     margin-top: .4rem;
     color: var(--txtB2);
 }
 
-.projSub .projImg {
-    border-left: 2rem solid var(--main2);
-}
-
-.projSub .projImg::before {
-    content: 'Click to open';
-    background-color: var(--main2);
-}
-
 .imgOpen {
     position: fixed;
-    top: 7%;
-    right: 5%;
+    top: calc(1rem + env(safe-area-inset-top, 0px));
+    right: calc(1rem + env(safe-area-inset-right, 0px));
     z-index: 101;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    /* border-radius: 50%; */
     background-color: var(--main);
     color: var(--txtW);
-    border: none;
-    padding: .5vw .75vw;
-    font-size: 1.2vw;
-    scale: 1.3;
     cursor: pointer;
+    transition: background-color 160ms ease;
 }
 
 .imgOpen i {
-    line-height: -2px;
-    /* font-size: 900px; */
+    font-size: 1rem;
+    line-height: 1;
+    transition: transform 180ms ease;
+}
+
+.imgOpen:focus-visible {
+    outline: 2px solid var(--txtW2);
+    outline-offset: 3px;
+}
+
+.imgOpen:active {
+    background-color: var(--mainAlt);
+}
+
+@media (hover: hover) {
+    .imgOpen:hover {
+        background-color: var(--mainAlt);
+    }
 }
 
 .open {
@@ -139,6 +199,7 @@
     justify-content: center;
     align-items: center;
     gap: 1rem;
+    animation: proj-overlay-fade-in 200ms ease both;
 }
 
 .proj-overlay .projImg {
@@ -150,6 +211,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    animation: proj-image-scale-in 200ms ease both;
 }
 
 .proj-overlay .projImg img {
@@ -157,16 +219,144 @@
     max-height: 90vh;
 }
 
+@keyframes proj-overlay-fade-in {
+    from {
+        opacity: 0;
+    }
 
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes proj-image-scale-in {
+    from {
+        opacity: 0;
+        transform: scale(.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .imgOpen,
+    .imgOpen i,
+    .proj-overlay,
+    .proj-overlay .projImg {
+        animation: none;
+        transition: none;
+    }
+}
+
+/*  */
+
+.sec4_sep {
+    height: 6rem;
+}
+
+.sec4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+.sec4_bg {
+    background-image: url('/linesBg2.svg');
+    background-color: var(--bg3);
+    position: absolute;
+    width: 100vw;
+    height: 100%;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    background-position:right bottom;
+    background-size: 20rem;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.sec4_wrap {
+    display: flex;
+    padding: 10rem 0;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%;
+    position: relative;
+}
+
+.sec4 h1 {
+    color: var(--txtB);
+    margin-bottom: 3rem;
+    text-align: left;
+}
+
+.sec4 h1::before {
+    content: ' ';
+    width: 3.5rem;
+    height: 3rem;
+    background-color: var(--main4);
+    position: absolute;
+    transform: translate(-1rem, 2rem);
+    z-index: -1;
+}
+
+.sec4 p1 {
+    color: var(--txtB2);
+    text-align: left;
+    width: 80%;
+}
+
+.sec4_form {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3rem;
+    width: 100%;
+}
+
+.sec4_formWrap {
+    flex: 1;
+    max-width: 40rem;
+}
+
+.sec4_call {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-left: 3rem;
+    border-left: 1px solid var(--navOutline);
+}
+
+.sec4_call span {
+    color: var(--txtB3);
+    opacity: 0.6;
+    padding-left: 0.1rem;
+}
+
+.sec4 .sec4_call a {
+    padding: 0;
+    background: none;
+    font-size: 2rem;
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--txtB);
+}
+
+.sec4 .sec4_call a:hover {
+    background: none;
+    color: var(--main);
+}
 
 
 /* Mobile */
 
 @media (max-width: 1024px) {
-    .imgOpen {
-        scale: 2;
-    }
-
     .projImg::before {
         display: none;
     }
@@ -211,7 +401,47 @@
         font-size: 1.5rem;
     }
 
-    .imgOpen {
-        scale: 3.5;
+    .sec4_wrap {
+        padding: 8rem 0;
+    }
+    
+    .sec4 h1 {
+        margin-top: 0;
+    }
+
+    .sec4 h1::before {
+        content: ' ';
+        width: 1.75rem;
+        height: 1.5rem;
+        position: absolute;
+        transform: translate(-.5rem, .8rem);
+        z-index: -1;
+    }
+
+    .sec4 p1 {
+        width: 100%;
+    }
+
+    .sec4_call span {
+        color: var(--txtB);
+    }
+
+    .sec4_form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2rem;
+    }
+
+    .sec4_formWrap {
+        max-width: none;
+        width: 100%;
+    }
+
+    .sec4_call {
+        padding-left: 0;
+        padding-top: 2rem;
+        border-left: none;
+        border-top: 1px solid var(--navOutline);
+        align-items: center;
     }
 }

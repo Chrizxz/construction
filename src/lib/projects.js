@@ -5,6 +5,7 @@ export function initProjectImageExpand() {
     window.__projExpandInitialized = true;
 
     let currentOpen = null;
+    let currentOpener = null;
     const body = document.body;
 
     function createOverlay() {
@@ -46,10 +47,16 @@ export function initProjectImageExpand() {
         overlay.appendChild(closeBtn);
         overlay.appendChild(projImgWrapper);
 
+        currentOpener = item.querySelector('.projImg');
+        if (currentOpener && !currentOpener.hasAttribute('tabindex')) {
+            currentOpener.setAttribute('tabindex', '-1');
+        }
+
         overlay.style.display = 'flex';
         body.style.overflow = 'hidden';
         item.classList.add('is-open');
         currentOpen = item;
+        closeBtn.focus();
     }
 
     function closeCurrent() {
@@ -62,6 +69,11 @@ export function initProjectImageExpand() {
         currentOpen.classList.remove('is-open');
         currentOpen = null;
         body.style.overflow = '';
+
+        if (currentOpener) {
+            currentOpener.focus();
+        }
+        currentOpener = null;
     }
 
     // click inside .projImg / close when click overlay or close button
