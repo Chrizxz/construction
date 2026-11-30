@@ -110,6 +110,11 @@
     cursor: pointer;
 }
 
+.imgOpen i {
+    line-height: -2px;
+    /* font-size: 900px; */
+}
+
 .open {
     transition: all 0.5s ease;
 }

@@ -10,6 +10,7 @@
 
     --bg: white;
     --bg2: #ad5c00;
+    --bg3: #F8F3E8;
 
     --navBar:white;
     --navBarAlt: #e1e3e6;
@@ -17,6 +18,7 @@
     --navOutline2: #e1e3e61a;
 
     --main: #800000;
+    --mainAlt: #c90013;
     --main2: #ad5c00;
     --main3: #ffad52;
     --main4: #ffde8c;
@@ -36,7 +38,6 @@
 
     --open: #01b700;
     --busy: #e5b700;
-    --closed: #c90013;
 
     --footer: #003179;
 

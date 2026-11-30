@@ -3,6 +3,7 @@
 <script>
     import '$css/global.css';
     import './page.css';
+    import QuoteForm from '$lib/components/QuoteForm.svelte';
 </script>
 
 <div class="page contactPage">
@@ -24,6 +25,9 @@
                         <span>PHONE</span>
                         <p1><a href="tel:+13078994988"> (307) 899-4988</a></p1>
                     </div>
+                </div>
+                <div class="contactQuote">
+                    <QuoteForm contact/>
                 </div>
             </div>
         </div>

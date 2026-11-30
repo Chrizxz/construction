@@ -3,6 +3,7 @@
 <script>
     import '$css/global.css';
     import './page.css';
+    import QuoteForm from '$lib/components/QuoteForm.svelte';
 </script>
 
 <span class="headspace"></span>
@@ -66,9 +67,17 @@
             <h1>Ready to Work with Us?</h1>
             <p1>
                 Whether you have a question, need a quote, or want to discuss your ideas, 
-                we’re here to help. Reach out to us today and let’s build something great together.
+                we're here to help. Reach out to us today and let's build something great together.
             </p1>
-            <a href="/contact" class="btn">LET'S BUILD</a>
+            <div class="sec4_form">
+                <div class="sec4_formWrap">
+                    <QuoteForm />
+                </div>
+                <div class="sec4_call">
+                    <span>CALL US</span>
+                    <a href="tel:+13078994988">(307) 899-4988</a>
+                </div>
+            </div>
         </div>
     </section>
 </div>

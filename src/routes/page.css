@@ -7,7 +7,7 @@
     flex-direction: row;
     justify-content: space-between;
     align-items: flex-start;
-    padding-top: 6rem;
+    padding-top: 12rem;
     padding-bottom: 8rem;
 }
 
@@ -48,7 +48,7 @@
 
 .sec1_R {
     width: 100%;
-    height: 35rem;
+    height: 30rem;
 }
 
 .sec1_R div {
@@ -88,7 +88,7 @@
 
 .sec2_wrap {
     display: flex;
-    padding: 8rem 0;
+    padding: 8.5rem 0;
     flex-direction: column;
     align-items: center;
     height: 100%;
@@ -147,6 +147,7 @@
     color: var(--main3);
     margin-bottom: 1rem;
     position: relative;
+    /* transform: translateX(-100%); */
 }
 
 .sec2_item i::after {
@@ -154,11 +155,24 @@
     font-size: 3rem;
     font-family: 'Instrument Sans', serif;
     position: absolute;
+    -webkit-text-stroke: max(10px, 0.018em) var(--main2);
+    paint-order: stroke fill;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, 10%);
-    /* z-index: -1; */
+    transform: translate(-50%, -20%);
+    z-index: 2;
 }
+
+/* .sec2_item::before {
+    content: ' ';
+    width: 3.5rem; 
+    height: 6rem;
+    position: absolute;
+    transform: translate(-48%, 0%);
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: contrast(1.5);
+    z-index: 1;
+} */
 
 .sec2_item:nth-child(1) i::after {
     content: 'Honesty';
@@ -173,7 +187,9 @@
 }
 
 .sec2_item p1 {
+    margin-top: 1em;
     color: var(--txtW);
+    max-width: 80%;
 }
 
 /*  */
@@ -244,6 +260,7 @@
 
 .sec4_bg {
     background-image: url('/linesBg2.svg');
+    background-color: var(--bg3);
     position: absolute;
     width: 100vw;
     height: 100%;
@@ -288,24 +305,55 @@
     width: 80%;
 }
 
-.sec4 a {
-    color: var(--txtB);
-    background-color: var(--main2);
-    padding: 1rem 3rem;
-    color: var(--txtW);
-    transition: background-color 0.2s ease-in-out;
+.sec4_form {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3rem;
+    width: 100%;
 }
 
-.sec4 a:hover {
-    color: var(--txtW);
-    background-color: var(--main3);
+.sec4_formWrap {
+    flex: 1;
+    max-width: 40rem;
 }
+
+.sec4_call {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-left: 3rem;
+    border-left: 1px solid var(--navOutline);
+}
+
+.sec4_call span {
+    color: var(--txtB3);
+    opacity: 0.6;
+    padding-left: 0.1rem;
+}
+
+.sec4 .sec4_call a {
+    padding: 0;
+    background: none;
+    font-family: 'Instrument Sans', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--txtB);
+}
+
+.sec4 .sec4_call a:hover {
+    background: none;
+    color: var(--main2);
+}
+
 
 /* Mobile */
 
 @media (max-width: 768px) {
     .sec1 {
         padding: 5rem 0;
+        padding-top: 15rem;
     }
 
     .sec1_L h1::before {
@@ -371,7 +419,7 @@
     }
     
     .sec2_item {
-        width: 100%;
+        width: 85%;
     }
 
     .sec2_item:nth-child(2) {
@@ -431,5 +479,28 @@
 
     .sec4 p1 {
         width: 100%;
+    }
+
+    .sec4_call span {
+        color: var(--txtB);
+    }
+
+    .sec4_form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2rem;
+    }
+
+    .sec4_formWrap {
+        max-width: none;
+        width: 100%;
+    }
+
+    .sec4_call {
+        padding-left: 0;
+        padding-top: 2rem;
+        border-left: none;
+        border-top: 1px solid var(--navOutline);
+        align-items: center;
     }
 }

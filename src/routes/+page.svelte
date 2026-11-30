@@ -3,6 +3,7 @@
 <script>
     import './page.css';
     import HeroSlideshow from '$lib/components/HeroSlideshow.svelte';
+    import QuoteForm from '$lib/components/QuoteForm.svelte';
 </script>
   
 <HeroSlideshow/>
@@ -34,21 +35,21 @@
             <div class="sec2_T">
                 <h1>Our Core Values.</h1>
                 <p1>
-                    A strong foundation isn't just about concrete and steel — it's about the principles that guide our work. 
-                    Our commitment to excellence is reflected in our core values, which shape every project we undertake:
+                    A strong foundation is built from more than concrete and steel. It's also grounded in the principles that guide every step of the job. 
+                    Our commitment to excellence is reflected in the core values we uphold, helping us shape every project with integrity, purpose, and care:
                 </p1>
             </div>
             <div class="sec2_B">
                 <div class="sec2_item">
-                    <i class="fa-solid fa-handshake-angle"></i>
+                    <i class="fa-solid fa-handshake"></i>
                     <p1>We provide accurate estimates and honest communication throughout the project.</p1>
                 </div>
                 <div class="sec2_item">
-                    <i class="fa-solid fa-clock-two"></i>
+                    <i class="fa-solid fa-stopwatch"></i>
                     <p1>We complete projects efficiently without compromising on quality.</p1>
                 </div>
                 <div class="sec2_item">
-                    <i class="fa-solid fa-users"></i>
+                    <i class="fa-solid fa-eye"></i>
                     <p1>We keep clients informed at every stage of the construction process.</p1>
                 </div>
             </div>
@@ -63,7 +64,7 @@
             <p1>
                 <!-- With over 45 years of personal experience and 30 years as a trusted company, we bring unparalleled
                 expertise and dedication to every project. -->
-                With more than 45 years of personal experience and three decades of success as a trusted company, we’ve 
+                With more than 45 years of personal experience and three decades of success as a trusted company, we've 
                 built a reputation for delivering quality, reliability, and a deep commitment to our clients. Our long-standing 
                 presence in the industry reflects not only our expertise but also the strong relationships we've developed and 
                 the pride we take in every project we undertake.
@@ -77,9 +78,17 @@
             <h1>Ready to Work with Us?</h1>
             <p1>
                 Whether you have a question, need a quote, or want to discuss your ideas, 
-                we’re here to help. Reach out to us today and let’s build something great together.
+                we're here to help. Reach out to us today and let's build something great together.
             </p1>
-            <a href="/contact" class="btn">LET'S BUILD</a>
+            <div class="sec4_form">
+                <div class="sec4_formWrap">
+                    <QuoteForm />
+                </div>
+                <div class="sec4_call">
+                    <span>CALL US</span>
+                    <a href="tel:+13078994988">(307) 899-4988</a>
+                </div>
+            </div>
         </div>
     </section>
 </div>
