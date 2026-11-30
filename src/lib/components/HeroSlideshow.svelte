@@ -69,7 +69,7 @@
             <p>{slides[currentIndex].subtitle}</p>
             <div>
                 <a href="/contact" class="btn">GET A FREE QUOTE</a>
-                <a href="/contact" class="btn">VIEW OUR PROJECT</a>
+                <a href="/projects" class="btn">VIEW OUR PROJECTS</a>
             </div>
         </div>
     </div>
@@ -86,7 +86,7 @@
                 <p>{slides[nextIndex].subtitle}</p>
                 <div>
                     <a href="/contact" class="btn">GET A FREE QUOTE</a>
-                    <a href="/contact" class="btn">VIEW OUR PROJECT</a>
+                    <a href="/projects" class="btn">VIEW OUR PROJECTS</a>
                 </div>
             </div>
         </div>
